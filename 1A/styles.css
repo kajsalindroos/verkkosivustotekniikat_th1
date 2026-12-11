@@ -1,0 +1,220 @@
+
+/* Otsikoiden fontti */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+
+header h1 {
+    margin: 0;
+    font-size: 52px;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+}
+
+h2 {
+    color: #1675C5;
+    font-size: 28px;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 500;
+}
+
+/* Yleiset asetukset */
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* Yläosa */
+
+header {
+    background-color: #1675C5;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+header p {
+    margin-bottom: 0;
+    font-size: 18px;
+}
+
+/* Navigointivalikko */
+
+nav {
+    background-color: #24A66A;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 5px;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #187C4B;
+    text-decoration: underline;
+}
+
+nav a:focus-visible {
+    outline: 3px solid #222222;
+    outline-offset: 3px;
+}
+
+/* Sivun sisältö */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.esittely {
+    background-color: #FFF4C2;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #1675C5;
+    font-size: 28px;
+}
+
+.esittely img {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* Aktiviteettilista */
+
+.aktiviteettilista {
+    padding-left: 25px;
+}
+
+.aktiviteettilista li {
+    margin-bottom: 12px;
+}
+
+/* Hinnastotaulukko */
+
+.taulukon-sailio {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+    color: #1675C5;
+}
+
+th {
+    background-color: #E65A91;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #777777;
+    padding: 12px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #EAF5FF;
+}
+
+/* Alatunniste */
+
+footer {
+    background-color: #1675C5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Responsiivisuus */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav li {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+
+    main {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    .esittely {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
